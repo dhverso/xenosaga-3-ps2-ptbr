@@ -61,7 +61,7 @@ dois discos e um guia `LEIA-ME.txt`. Como instalar: veja **💾 Instalação** a
 - **Interface:** PV/PE no lugar de HP/EP, PH para os pontos de habilidade, Impulso (Boost), Quebra (Break), Golpe
   especial.
 - **Termos do mundo:** *Federation → Federação · Realian → Realiano · Abel's Ark → Arca de Abel · Song of Nephilim →
-  Canção de Nephilim · Segment File → Arquivo de segmentos*.
+  Canção de Nephilim · Segment File → Segmentos*.
 - **Nomes próprios ficam:** personagens, naves (Elsa, Durandal), lugares como Labyrinthos e termos como Zohar, Gnosis e
   E.S.
 
