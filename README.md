@@ -28,8 +28,15 @@ técnicas, itens, inimigos, o **Banco de dados** inteiro e imagens com texto em 
 
 ## 📥 Download
 
-**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). Dentro do zip vêm os patches xdelta dos
-dois discos e um guia `LEIA-ME.txt`. Como instalar: veja **💾 Instalação** abaixo.
+**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). São dois arquivos, cada um com um guia
+`LEIA-ME.txt`. Baixe só o de onde você joga:
+
+| Onde você joga | Arquivo | O que vem dentro |
+|---|---|---|
+| PCSX2 ou PlayStation 2 | `XS3_PTBR_(versão).zip` | Patches xdelta dos dois discos |
+| Project Zohar (PC) | `XS3_PTBR_(versão)_ProjectZohar.zip` | Mod `xs3-ptbr.zpk` |
+
+Como instalar: veja **💾 Instalação** abaixo.
 
 ## 🎮 O que foi traduzido
 
@@ -89,7 +96,9 @@ Você precisa das suas **próprias ISOs** da versão americana (NTSC-U). **Este 
 
 ## 💾 Instalação
 
-1. Baixe o zip na página de [Releases](../../releases) e descompacte.
+### 🎮 PCSX2 ou PlayStation 2
+
+1. Baixe o `XS3_PTBR_(versão).zip` na página de [Releases](../../releases) e descompacte.
 2. **Faça uma cópia** das suas ISOs originais.
 3. Aplique o patch de cada disco:
    - **🪟 Windows:** abra o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher). Em *Original file*,
@@ -106,10 +115,43 @@ Você precisa das suas **próprias ISOs** da versão americana (NTSC-U). **Este 
 **Para atualizar** a partir de uma versão anterior, aplique o patch novo numa nova cópia das ISOs **originais** (o patch é
 sempre aplicado na ISO original, nunca numa ISO já traduzida). **Para voltar ao inglês**, use a ISO original.
 
+### 🖥️ Project Zohar (PC)
+
+O [Project Zohar](https://github.com/OpokXeno/project-zohar) é um port não oficial da trilogia *Xenosaga* para PC
+(Windows, Linux e macOS), feito por OpokXeno a partir do código descompilado dos jogos de PS2. Ele roda o jogo direto no
+computador, sem emulador, e usa os discos que você já tem. Entre os recursos opcionais estão:
+
+- resolução interna até 4K, tela widescreen e ultrawide;
+- taxa de quadros alta (até 240 FPS ou sem limite);
+- salvamento automático, salvar em qualquer lugar e avanço rápido;
+- melhorias visuais, como sombras, iluminação e anti-aliasing;
+- suporte a mods, que é como a tradução entra no jogo.
+
+O Project Zohar é um projeto separado, sem ligação com esta tradução, e também não inclui o jogo.
+
+**Como instalar o mod da tradução** (conferido no Project Zohar 0.2.0):
+
+1. Baixe o [Project Zohar](https://github.com/OpokXeno/project-zohar/releases) e o `XS3_PTBR_(versão)_ProjectZohar.zip`
+   na página de [Releases](../../releases). Descompacte os dois.
+2. Abra o Project Zohar, escolha o **Episode III** e converta as suas ISOs **americanas originais**. Não use a ISO com o
+   patch da tradução.
+3. Abra **Mods** e escolha a aba do **Episode III**.
+4. Escolha **Add a mod** → **Add mod pack (.zpk)...** e selecione o `xs3-ptbr.zpk`. O mod já entra ativado.
+5. Volte e clique em **Play**.
+
+**Para atualizar**, adicione o `xs3-ptbr.zpk` novo do mesmo jeito e escolha **Replace**. **Para voltar ao inglês**,
+desative o mod na mesma tela.
+
+- **Conquistas (RetroAchievements):** funcionam com os discos americanos originais e o mod. Com a ISO traduzida, o Project
+  Zohar não encontra as conquistas.
+- **Saves do PCSX2:** em **Settings** → **Saves** → **Import and export saves**, escolha o seu cartão de memória.
+- **O que fica em inglês no Project Zohar:** a palavra OPTIONS da tela de título, o menu do console do Professor e o
+  rótulo "Door" das portas, que o mod não alcança.
+
 ## 🔒 Segurança
 
-- Baixe os patches **só pela página de [Releases](../../releases) deste repositório**.
-- Confira os patches com o `SHA256SUMS.txt` do pacote (Windows: `certutil -hashfile XS3_PTBR_Disco1.xdelta SHA256`;
+- Baixe os patches e o mod **só pela página de [Releases](../../releases) deste repositório**.
+- Confira os arquivos com o `SHA256SUMS.txt` de cada zip (Windows: `certutil -hashfile XS3_PTBR_Disco1.xdelta SHA256`;
   Linux/macOS: `sha256sum -c SHA256SUMS.txt`).
 - Faça backup do seu cartão de memória antes de jogar (no PCSX2, o `Mcd001.ps2` da pasta `memcards`).
 
@@ -120,17 +162,20 @@ sempre aplicado na ISO original, nunca numa ISO já traduzida). **Para voltar ao
 | O Delta Patcher dá erro de checksum ou "source file" | A ISO não é a americana original 1:1 (ou já foi traduzida antes). Confira o CRC32/SHA-1 da tabela acima. |
 | Textos misturados (parte em inglês, parte em português) depois de atualizar | Você carregou um *save state* feito com a versão anterior. Reinicie o jogo e continue pelo save do cartão de memória. |
 | O disco 2 não é aceito na troca de disco | Aplique o patch do disco 2 na ISO do **disco 2**, da mesma versão do patch usada no disco 1. |
+| Project Zohar: cenas em inglês ou faltando, ou "This disc has no achievements" | Você converteu a ISO traduzida. Converta as ISOs americanas originais e use o mod (`xs3-ptbr.zpk`). |
+| Project Zohar: o jogo abre em inglês | Confira em **Mods**, na aba do Episode III, se o mod está na lista **Enabled**. |
 | Tela preta ou travamento | Abra uma issue informando onde aconteceu. |
 
 ## 🐞 Achou um erro?
 
-Abra uma [issue](../../issues/new/choose) usando o formulário "Erro na tradução". Informe a versão do patch, o disco, o
-lugar do jogo e, se puder, mande um print. Toda correção de português também é bem-vinda.
+Abra uma [issue](../../issues/new/choose) usando o formulário "Erro na tradução". Informe a versão, se joga no PS2/PCSX2 ou no Project
+Zohar, o disco, o lugar do jogo e, se puder, mande um print. Toda correção de português também é bem-vinda.
 
 ## 🙏 Créditos
 
 - **Tradução, revisão e ferramentas:** [DHverso](https://github.com/dhverso).
 - **Acompanhe o DHverso:** [site](https://dhverso.com.br), [YouTube](https://www.youtube.com/@dhversobr) e [X](https://x.com/dhverso).
+- **[Project Zohar](https://github.com/OpokXeno/project-zohar):** OpokXeno, autor do port para PC.
 - **Fontes livres (licença OFL)** usadas nas imagens: Arimo, BIZ UDGothic, BIZ UDMincho, Crimson Text, Michroma e Zen Dots,
   entre outras.
 
@@ -145,8 +190,8 @@ frase estranha, abra uma [issue](../../issues), porque toda sugestão ajuda.
   projeto não é oficial, nem aprovado ou apoiado por elas.
 - *Xenosaga Episode III: Also sprach Zarathustra* e todos os nomes, marcas e personagens pertencem aos seus donos
   (© Bandai Namco Entertainment / Monolith Soft).
-- O patch contém **apenas as diferenças** em relação ao jogo original e **não funciona sem uma cópia do jogo**. Nenhum
-  arquivo do jogo é distribuído aqui. Não peça nem compartilhe ISOs neste repositório.
+- O patch contém **apenas as diferenças** em relação ao jogo original e **não funciona sem uma cópia do jogo**. O mod do
+  Project Zohar traz só os textos, as tabelas e as imagens que a tradução alterou. O jogo não é distribuído aqui. Não peça nem compartilhe ISOs neste repositório.
 - Pode usar e compartilhar o patch à vontade, **de graça**. Ele **não pode ser vendido** nem monetizado. Se alguém
   cobrou por ele, você foi enganado. Veja [LICENSE.txt](LICENSE.txt).
 - Se você é detentor de algum direito e quer que algo seja retirado, abra uma issue ou entre em contato pelo GitHub.
