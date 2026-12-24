@@ -129,7 +129,7 @@ computador, sem emulador, e usa os discos que você já tem. Entre os recursos o
 
 O Project Zohar é um projeto separado, sem ligação com esta tradução, e também não inclui o jogo.
 
-**Como instalar o mod da tradução** (conferido no Project Zohar 0.2.0):
+**Como instalar o mod da tradução** (testado no Project Zohar 0.4.2):
 
 1. Baixe o [Project Zohar](https://github.com/OpokXeno/project-zohar/releases) e o `XS3_PTBR_(versão)_ProjectZohar.zip`
    na página de [Releases](../../releases). Descompacte os dois.
