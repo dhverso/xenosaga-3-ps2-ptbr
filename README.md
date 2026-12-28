@@ -1,4 +1,4 @@
-![Xenosaga Episode III: Also sprach Zarathustra — Tradução PT-BR](imagens/banner.png)
+![Xenosaga Episode III: Also sprach Zarathustra — Tradução PT-BR](imagens/banner_v2.png)
 
 # 🌌 Xenosaga Episode III: Also sprach Zarathustra (PS2) — Tradução PT-BR
 
