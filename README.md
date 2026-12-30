@@ -25,8 +25,6 @@ técnicas, itens, inimigos, o **Banco de dados** inteiro e imagens com texto em 
 | Tela de título | Conversa entre a Shion e a Miyuki |
 | ![Menu principal](imagens/fotos/03.jpg) | ![Batalha](imagens/fotos/04.jpg) |
 | Menu principal | Batalha |
-| ![Linha de estilos](imagens/fotos/11.jpg) | ![Status](imagens/fotos/12.jpg) |
-| Linha de estilos | Status |
 
 ## 📥 Download
 
