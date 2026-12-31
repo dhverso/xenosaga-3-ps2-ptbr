@@ -79,7 +79,7 @@ Como instalar: veja **💾 Instalação** abaixo.
 | Nomes de personagens, naves e organizações com nome próprio | São nomes próprios, iguais em todas as versões do jogo. |
 | Vozes e dublagem | Ficam as vozes originais em inglês. As legendas estão em português. |
 | Créditos finais | Ficam como no original. |
-| Placas e avisos desenhados nos cenários 3D (WARNING, EXIT…) | Fazem parte da arte dos cenários. |
+| Placas e avisos desenhados nos cenários 3D | Fazem parte da arte dos cenários. |
 | Logotipos e copyright | Marcas registradas. |
 | Siglas desenhadas dentro de ícones | Ficam como no original. O texto do jogo explica cada uma. |
 
