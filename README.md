@@ -12,7 +12,7 @@ Tradução de fã do **Xenosaga Episode III: Also sprach Zarathustra** (PlayStat
 discos**. **Tradução completa para o português do Brasil**, com menus, história, diálogos, legendas das cenas, golpes,
 técnicas, itens, inimigos, o **Banco de dados** inteiro e imagens com texto em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Bandai Namco ou a Monolith Soft
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Bandai Namco ou a Monolith Soft
 (veja o aviso legal no fim desta página).*
 
 > ✅ O jogo inteiro está traduzido, nos dois discos. Se achar algum problema, abra uma [issue](../../issues).
@@ -185,7 +185,7 @@ frase estranha, abra uma [issue](../../issues), porque toda sugestão ajuda.
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Bandai Namco, a Monolith Soft ou qualquer outra empresa envolvida no jogo. O
   projeto não é oficial, nem aprovado ou apoiado por elas.
 - *Xenosaga Episode III: Also sprach Zarathustra* e todos os nomes, marcas e personagens pertencem aos seus donos
